@@ -75,6 +75,7 @@ Every fundamental node provides:
 | [Harden an SD-WAN Deployment (Cisco, Fortinet, Palo Alto/Panorama, Azure Virtual WAN)](../tasks/hardening/sd-wan-hardening.md) | Workflow | Azure | Bash | Hardening, Assurance |
 | [Harden Switch Layer 2 — Port Security, DHCP Snooping, ARP Inspection, STP Guards and IPv6 First-Hop Security](../tasks/hardening/switch-layer2-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance |
 | [Harden the Internet Edge — Perimeter Firewall Review, Anti-Spoofing, BGP and Exposure Self-Audit](../tasks/hardening/perimeter-firewall-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance |
+| [Harden the Management Plane of Network Devices (AAA, SSH, SNMPv3, NTP, Logging, Config Backup)](../tasks/hardening/network-device-management-plane-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance, Administration |
 | [Hardening — Active Directory Kerberos & LDAP Protocol Hardening](../tasks/hardening/ad-kerberos-ldap-hardening.md) | Workflow | Windows Server, Active Directory | PowerShell | Hardening, Administration, Assurance |
 | [Hardening — AppLocker & Application Control Phased Enterprise Rollout](../tasks/hardening/applocker-deployment-rollout.md) | Workflow | Windows, Windows Server | PowerShell | Hardening, Administration, Assurance |
 | [Host Firewall and Port Management](../tasks/administration/firewall-port-management.md) | Workflow | Windows, Windows Server, Linux | PowerShell, CMD, Bash | Administration, Hardening |

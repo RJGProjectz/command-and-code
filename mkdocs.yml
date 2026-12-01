@@ -507,6 +507,7 @@ nav:
               - VPN Gateway Hardening (IPsec/IKEv2 & SSL VPN): tasks/hardening/vpn-gateway-hardening.md
               - Perimeter Firewall & Internet Edge Hardening: tasks/hardening/perimeter-firewall-hardening.md
               - Switch Layer 2 Hardening: tasks/hardening/switch-layer2-hardening.md
+              - Network Device Management-Plane Hardening: tasks/hardening/network-device-management-plane-hardening.md
           - Assurance:
               - Overview: tasks/assurance/index.md
               - Posture Audit (Workstation/Server/AD): tasks/assurance/posture-audit.md
