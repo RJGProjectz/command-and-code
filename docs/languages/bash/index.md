@@ -64,6 +64,7 @@ Bash knowledge lives in two places:
 | [File Integrity Monitoring (AIDE, SACLs, Sysmon)](../../tasks/assurance/file-integrity-monitoring.md) | Workflow | Linux, Windows, Windows Server | Bash, PowerShell | Assurance, Detection Engineering |
 | [Harden a Remote-Access VPN Gateway (IPsec/IKEv2 and SSL VPN)](../../tasks/hardening/vpn-gateway-hardening.md) | Workflow | Linux, Windows, Azure | Bash, PowerShell | Hardening, Assurance |
 | [Harden an SD-WAN Deployment (Cisco, Fortinet, Palo Alto/Panorama, Azure Virtual WAN)](../../tasks/hardening/sd-wan-hardening.md) | Workflow | Azure | Bash | Hardening, Assurance |
+| [Harden Switch Layer 2 — Port Security, DHCP Snooping, ARP Inspection, STP Guards and IPv6 First-Hop Security](../../tasks/hardening/switch-layer2-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance |
 | [Harden the Internet Edge — Perimeter Firewall Review, Anti-Spoofing, BGP and Exposure Self-Audit](../../tasks/hardening/perimeter-firewall-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance |
 | [Host Firewall and Port Management](../../tasks/administration/firewall-port-management.md) | Workflow | Windows, Windows Server, Linux | PowerShell, CMD, Bash | Administration, Hardening |
 | [Host Performance and System Resource Auditing](../../tasks/administration/performance-resource-auditing.md) | Workflow | Windows, Linux | PowerShell, Bash, Python | Administration, Troubleshooting |

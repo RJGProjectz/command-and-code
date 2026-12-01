@@ -506,6 +506,7 @@ nav:
               - SD-WAN Hardening (Cisco/Fortinet/Palo Alto/Azure): tasks/hardening/sd-wan-hardening.md
               - VPN Gateway Hardening (IPsec/IKEv2 & SSL VPN): tasks/hardening/vpn-gateway-hardening.md
               - Perimeter Firewall & Internet Edge Hardening: tasks/hardening/perimeter-firewall-hardening.md
+              - Switch Layer 2 Hardening: tasks/hardening/switch-layer2-hardening.md
           - Assurance:
               - Overview: tasks/assurance/index.md
               - Posture Audit (Workstation/Server/AD): tasks/assurance/posture-audit.md
