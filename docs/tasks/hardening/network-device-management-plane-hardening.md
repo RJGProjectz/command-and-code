@@ -8,16 +8,17 @@ category: Workflow
 security_domain: Network
 author: RJGProjectz
 date_created: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 tags: [network-device, management-plane, hardening, aaa, tacacs, radius, ssh, snmpv3, ntp, syslog, config-backup, firmware, cisco-ios, fortigate, pfsense, opnsense, known-exploited-vulnerabilities]
 aliases: [network device hardening, router hardening, switch management hardening, management plane hardening, TACACS+, AAA new-model, disable telnet, SSH version 2, SNMPv3, remove SNMP community, NTP authentication, management VRF, vty access-class, config backup, Oxidized, RANCID, login banner, firmware lifecycle]
 difficulty: advanced
-verified: false
+verified: true
+last_verified: 2026-12-01
 ---
 
 # Harden the Management Plane of Network Devices (AAA, SSH, SNMPv3, NTP, Logging, Config Backup)
 > **Created**: 2026-11-30T20:00:00Z
-> **Last Modified**: 2026-11-30T20:00:00Z
+> **Last Modified**: 2026-12-01T18:00:00Z
 > **Author**: RJGProjectz
 
 > [!CAUTION]
@@ -25,10 +26,8 @@ verified: false
 > AAA, VTY access lists and SSH settings are the classic way to lock yourself out of a router or
 > switch. Keep a console session open, confirm the local fallback account works **before** you
 > point the device at a AAA server, and save the configuration only after you have logged in again
-> through a second session. Snippets are examples with placeholder secrets.
-> **VERIFY BEFORE PRODUCTION USE:** only part of this page has been checked against vendor
-> documentation so far, and nothing was run in a lab: confirm every command for your platform and
-> release.
+> through a second session. Snippets are examples with placeholder secrets. Commands were checked
+> against vendor documentation, not run in a lab: confirm syntax for your software release.
 
 **Trigger:** you deploy or inherit routers, switches or firewalls; an audit finds Telnet, SNMP
 `public` or shared admin passwords; or an advisory describes attackers living on network devices.
@@ -112,7 +111,8 @@ login on-success log
 when the server rejects the login. `service password-encryption` (type 7) is reversible; it only
 hides passwords from a glance. Use `algorithm-type scrypt` (type 9) for local secrets.
 
-Verify: `show aaa servers`, `show users`, `show running-config | include ^username|^enable`.
+Verify: `show tacacs` (TACACS+ servers), `show aaa servers` (RADIUS servers only), `show users`,
+`show running-config | include ^username|^enable`.
 
 FortiGate: remote administrators through a TACACS+ (or RADIUS/SAML) server group, plus lockout
 and timeout.
@@ -168,9 +168,10 @@ line con 0
   `ssh2-enum-algos` check.
 
 FortiGate: `set admin-https-ssl-versions tlsv1-2 tlsv1-3` under `config system global`; no `http`
-or `telnet` in any interface's `allowaccess`. pfSense / OPNsense: web UI on HTTPS only, SSH with
-key authentication only (**System > Advanced > Admin Access** / **System > Settings >
-Administration**).
+or `telnet` in any interface's `allowaccess`. pfSense: **System > Advanced**, **Admin Access**
+tab: protocol *HTTPS (SSL/TLS)* and *SSHd Key Only* set to *Public Key Only*. OPNsense:
+**System > Settings > Administration**: web GUI protocol *HTTPS*, and *Permit password login*
+cleared under Secure Shell.
 
 Verify: `show ip ssh`, `show running-config | section line vty`.
 
@@ -192,7 +193,8 @@ line vty 0 15
 ```
 
 Add `vrf-also` to the `access-class` line when sessions arrive through a management VRF. On
-FortiGate use `trusthost` on each admin account and remove administrative `allowaccess` from
+FortiGate set `trusthost1` to `trusthost10` (and `ip6-trusthost1` to `ip6-trusthost10`) on each
+account under `config system admin`, and remove administrative `allowaccess` from
 non-management interfaces (see
 [SD-WAN hardening, section 2](sd-wan-hardening.md#2-lock-down-the-management-plane)). On pfSense /
 OPNsense write an explicit rule allowing the management subnet to the web UI and SSH ports, then
@@ -221,8 +223,11 @@ snmpget -v3 -l authPriv -u nms -a SHA -A '<auth-passphrase>' -x AES -X '<priv-pa
 
 AES-128 is the standard SNMPv3 privacy algorithm (RFC 3826). AES-192 and AES-256 are vendor
 extensions: Cisco's `priv aes 256` needs a monitoring tool that implements Cisco's variant (in
-net-snmp, `-x AES-256-C` on builds that include it), so test before you standardise on it. Use a
-stronger authentication hash (`auth sha256` or higher) where both ends support it.
+net-snmp, `-x AES-256-C`, present only in builds configured with `--enable-blumenthal-aes` and
+not listed in the `snmpcmd` man page), so test before you standardise on it. Use a
+stronger authentication hash (`auth sha-2 256` or higher, IOS XE 17.10 and later, with AES
+privacy) where both ends support it. From IOS XE 17.11 the device rejects MD5, DES and 3DES for
+SNMPv3 users by default.
 
 FortiGate: `config system snmp user` with `set security-level auth-priv`, and no entries under
 `config system snmp community`. pfSense: use the NET-SNMP package, which includes SNMPv3, rather
@@ -281,8 +286,8 @@ Send to the SIEM and alert on:
 | Many failed logins | Guessing |
 
 FortiGate: `config log syslogd setting` with `set mode reliable` and `set enc-algorithm high`
-sends logs over TLS. pfSense / OPNsense: **Status > System Logs > Settings** / **System >
-Settings > Logging > Remote**.
+sends logs over TLS. pfSense: **Status > System Logs**, **Settings** tab, *Send log messages to
+remote syslog server*. OPNsense: **System > Settings > Logging**, **Remote** tab.
 
 → [Centralised log forwarding](../administration/centralized-log-forwarding-wef-rsyslog.md) ·
 [SIEM concepts](../../fundamentals/concepts/siem.md)
@@ -334,7 +339,7 @@ fi
   Internet-facing devices get the emergency patch timeline in
   [VPN gateway hardening, section 9](vpn-gateway-hardening.md#9-patch-the-gateway-as-an-emergency).
 - Download images only from the vendor, and compare the hash with the published value before
-  installing:
+  installing (`verify /sha512` needs IOS XE 16.5.1 or later; older software has `/md5` only):
 
 ```text
 verify /sha512 flash:<image-file>                (Cisco: compare with the SHA-512 on the download page)
@@ -362,6 +367,9 @@ no service udp-small-servers
 no service config
 ```
 
+- On IOS XE 16.6.4 and later the TCP and UDP small servers are already off by default, and BOOTP
+  is disabled with `ip dhcp bootp ignore` (which leaves DHCP running) rather than
+  `no ip bootp server`. Keep the older lines for earlier software.
 - The banner states that access is restricted and monitored. Do not put the organization name,
   device role or software version in it. Have legal counsel approve the wording.
 - Idle timeout of 10 minutes or less on console, VTY and web sessions.
@@ -423,11 +431,18 @@ such as removing logging or ACLs).
 - [Cisco — IOS XE Software Hardening Guide](https://sec.cloudapps.cisco.com/security/center/resources/IOS_XE_hardening)
 - [Cisco — Harden IOS Devices](https://www.cisco.com/c/en/us/support/docs/ip/access-lists/13608-21.html)
 - [Cisco — Catalyst 9300 System Management Configuration Guide: Administering the Device (NTP authentication)](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/configuration_guide/sys_mgmt/b_1712_sys_mgmt_9300_cg/administering_the_device.html)
+- [Cisco — Catalyst 9300 Security Configuration Guide: Configuring TACACS+](https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-12/configuration_guide/sec/b_1712_sec_9300_cg/configuring_tacacs_.html)
+- [Cisco — SNMP Configuration Guide, IOS XE 17.x: SNMP support](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/snmp/configuration/xe-17-x/snmp-xe-17-book/nm-snmp-cfg-snmp-support.html)
+- [Cisco — IOS XE Software Integrity Assurance](https://sec.cloudapps.cisco.com/security/center/resources/ios_xe_integrity_assurance.html)
 - [Cisco Security Advisory — IOS XE Web UI (CVE-2023-20198)](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z)
 - [CIS — Cisco Benchmarks](https://www.cisecurity.org/benchmark/cisco)
 - [Fortinet — FortiOS 7.6 Best Practices: Hardening](https://docs.fortinet.com/document/fortigate/7.6.0/best-practices/555436/hardening)
+- [Fortinet — FortiOS 7.6 CLI Reference: config system global](https://docs.fortinet.com/document/fortigate/7.6.0/cli-reference/339914554/config-system-global)
 - [Netgate — pfSense: Authentication servers](https://docs.netgate.com/pfsense/en/latest/usermanager/authentication-servers.html)
-- [OPNsense — Access / Servers and two-factor authentication](https://docs.opnsense.org/manual/two_factor.html)
+- [Netgate — pfSense: Admin Access tab](https://docs.netgate.com/pfsense/en/latest/config/advanced-admin.html)
+- [OPNsense — Two-factor authentication](https://docs.opnsense.org/manual/two_factor.html)
+- [OPNsense — System settings (Administration, Logging)](https://docs.opnsense.org/manual/settingsmenu.html)
+- [net-snmp — snmpcmd(1) common options](https://manpages.debian.org/unstable/snmp/snmpcmd.1.en.html)
 - [Oxidized — project repository](https://github.com/ytti/oxidized)
 - [RFC 8907 — The TACACS+ Protocol](https://www.rfc-editor.org/rfc/rfc8907)
 - [RFC 3414 — User-based Security Model for SNMPv3](https://www.rfc-editor.org/rfc/rfc3414)
