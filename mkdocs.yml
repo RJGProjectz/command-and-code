@@ -503,6 +503,7 @@ nav:
               - AD Kerberos & LDAP Protocol Hardening: tasks/hardening/ad-kerberos-ldap-hardening.md
               - Windows LAPS & Admin Tiering: tasks/hardening/windows-laps-admin-tiering.md
               - Per-Service Egress Control: tasks/hardening/per-service-egress-control.md
+              - SD-WAN Hardening (Cisco/Fortinet/Palo Alto/Azure): tasks/hardening/sd-wan-hardening.md
           - Assurance:
               - Overview: tasks/assurance/index.md
               - Posture Audit (Workstation/Server/AD): tasks/assurance/posture-audit.md
@@ -620,6 +621,7 @@ nav:
               - SMTP & Mail Routing: fundamentals/networking/smtp.md
               - VPN Architectures: fundamentals/networking/vpn.md
               - Microsegmentation: fundamentals/networking/microsegmentation.md
+              - SD-WAN Architecture & Attack Surface: fundamentals/networking/sd-wan.md
           - Identity, Access & Cryptography:
               - Kerberos Authentication: fundamentals/kerberos.md
               - LDAP & Active Directory: fundamentals/identity/ldap.md
