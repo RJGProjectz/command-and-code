@@ -170,6 +170,7 @@ Contain, investigate and preserve evidence.
 | [Failed Authentication Investigation](investigation/failed-authentication.md) | Workflow | Windows, Windows Server, Linux, Entra ID, Splunk | PowerShell, Bash, KQL, SPL | Investigation, Incident Response, Troubleshooting |
 | [File Integrity Monitoring (AIDE, SACLs, Sysmon)](assurance/file-integrity-monitoring.md) | Workflow | Linux, Windows, Windows Server | Bash, PowerShell | Assurance, Detection Engineering |
 | [Foothold, Command-and-Control & Defense Evasion — Awareness, Detection and Hardening](../offensive/foothold-command-control.md) | Workflow | Windows, Linux | — | Assessment |
+| [Harden a Remote-Access VPN Gateway (IPsec/IKEv2 and SSL VPN)](hardening/vpn-gateway-hardening.md) | Workflow | Linux, Windows, Azure | Bash, PowerShell | Hardening, Assurance |
 | [Harden an SD-WAN Deployment (Cisco, Fortinet, Palo Alto/Panorama, Azure Virtual WAN)](hardening/sd-wan-hardening.md) | Workflow | Azure | Bash | Hardening, Assurance |
 | [Hardening — Active Directory Kerberos & LDAP Protocol Hardening](hardening/ad-kerberos-ldap-hardening.md) | Workflow | Windows Server, Active Directory | PowerShell | Hardening, Administration, Assurance |
 | [Hardening — AppLocker & Application Control Phased Enterprise Rollout](hardening/applocker-deployment-rollout.md) | Workflow | Windows, Windows Server | PowerShell | Hardening, Administration, Assurance |

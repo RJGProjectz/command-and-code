@@ -63,6 +63,9 @@ Both ends must agree on the same proposals (encryption, integrity, Diffie-Hellma
 
 ## Related
 
+- [VPN gateway hardening](../../tasks/hardening/vpn-gateway-hardening.md)
+- [SASE, SSE and ZTNA](sase-ztna.md)
+- [SD-WAN architecture and attack surface](sd-wan.md)
 - [WireGuard VPN deployment](../../tasks/administration/wireguard-vpn-deployment.md)
 - [Microsegmentation](microsegmentation.md)
 

@@ -85,10 +85,10 @@ Pick the lane that matches the job in front of you. Each lane opens with the fir
 <div class="cc-searches cc-lane-chips" markdown>
 [Forensics · <!-- cc:count tasks="Forensics" -->53<!-- /cc:count -->](tasks/forensics/index.md)
 [Detection engineering · <!-- cc:count tasks="Detection Engineering" -->82<!-- /cc:count -->](tasks/detection-engineering/index.md)
-[Hardening · <!-- cc:count tasks="Hardening" -->186<!-- /cc:count -->](tasks/hardening/index.md)
-[Administration · <!-- cc:count tasks="Administration" -->200<!-- /cc:count -->](tasks/administration/index.md)
+[Hardening · <!-- cc:count tasks="Hardening" -->188<!-- /cc:count -->](tasks/hardening/index.md)
+[Administration · <!-- cc:count tasks="Administration" -->201<!-- /cc:count -->](tasks/administration/index.md)
 [Automation · <!-- cc:count tasks="Automation" -->58<!-- /cc:count -->](tasks/automation/index.md)
-[Assurance · <!-- cc:count tasks="Assurance" -->89<!-- /cc:count -->](tasks/assurance/index.md)
+[Assurance · <!-- cc:count tasks="Assurance" -->90<!-- /cc:count -->](tasks/assurance/index.md)
 [Threat intelligence · <!-- cc:count tasks="Threat Intelligence" -->11<!-- /cc:count -->](tasks/threat-intelligence/index.md)
 [All tasks](tasks/index.md)
 </div>
