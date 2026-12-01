@@ -172,6 +172,7 @@ Contain, investigate and preserve evidence.
 | [Foothold, Command-and-Control & Defense Evasion — Awareness, Detection and Hardening](../offensive/foothold-command-control.md) | Workflow | Windows, Linux | — | Assessment |
 | [Harden a Remote-Access VPN Gateway (IPsec/IKEv2 and SSL VPN)](hardening/vpn-gateway-hardening.md) | Workflow | Linux, Windows, Azure | Bash, PowerShell | Hardening, Assurance |
 | [Harden an SD-WAN Deployment (Cisco, Fortinet, Palo Alto/Panorama, Azure Virtual WAN)](hardening/sd-wan-hardening.md) | Workflow | Azure | Bash | Hardening, Assurance |
+| [Harden the Internet Edge — Perimeter Firewall Review, Anti-Spoofing, BGP and Exposure Self-Audit](hardening/perimeter-firewall-hardening.md) | Workflow | Linux | Bash | Hardening, Assurance |
 | [Hardening — Active Directory Kerberos & LDAP Protocol Hardening](hardening/ad-kerberos-ldap-hardening.md) | Workflow | Windows Server, Active Directory | PowerShell | Hardening, Administration, Assurance |
 | [Hardening — AppLocker & Application Control Phased Enterprise Rollout](hardening/applocker-deployment-rollout.md) | Workflow | Windows, Windows Server | PowerShell | Hardening, Administration, Assurance |
 | [Host Firewall and Port Management](administration/firewall-port-management.md) | Workflow | Windows, Windows Server, Linux | PowerShell, CMD, Bash | Administration, Hardening |
