@@ -18,7 +18,7 @@ last_verified: 2026-12-01
 
 # Harden the Management Plane of Network Devices (AAA, SSH, SNMPv3, NTP, Logging, Config Backup)
 > **Created**: 2026-11-30T20:00:00Z
-> **Last Modified**: 2026-12-01T18:00:00Z
+> **Last Modified**: 2026-12-01T14:00:00Z
 > **Author**: RJGProjectz
 
 > [!CAUTION]
