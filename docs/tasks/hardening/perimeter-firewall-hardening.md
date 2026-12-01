@@ -8,7 +8,7 @@ category: Workflow
 security_domain: Network
 author: RJGProjectz
 date_created: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 tags: [firewall, perimeter, internet-edge, rule-review, egress-filtering, anti-spoofing, urpf, bogons, bgp, rpki, ddos, exposure, nmap, ndiff, pfsense, fortigate, palo-alto, cisco-asa]
 aliases: [perimeter firewall hardening, edge firewall review, firewall rule base review, any-any rule, shadowed rules, unused firewall rules, egress filtering, BCP 38, uRPF, bogon filtering, RPKI, route origin validation, BGP security, RTBH, external exposure scan, outside-in scan, attack surface diff]
 difficulty: advanced
@@ -18,7 +18,7 @@ last_verified: 2026-11-30
 
 # Harden the Internet Edge — Perimeter Firewall Review, Anti-Spoofing, BGP and Exposure Self-Audit
 > **Created**: 2026-11-30T19:00:00Z
-> **Last Modified**: 2026-11-30T19:00:00Z
+> **Last Modified**: 2026-12-01T15:00:00Z
 > **Author**: RJGProjectz
 
 > [!CAUTION]
@@ -286,9 +286,11 @@ know about.
 | Admin interface, database, RDP, SMB or SNMP visible | Close today |
 | `vulns` list is not empty | Confirm the version, then patch or take the service off the internet |
 
-For the full defender-side discovery method (DNS, certificates, cloud resources) see the
-[offensive reconnaissance workflow](../../offensive/osint-active-recon.md), run against your own
-organization.
+For the full defender-side discovery method (certificate transparency, DNS zone review, cloud
+endpoint exports, dangling DNS) see the
+[external attack surface inventory](../assurance/external-attack-surface-inventory.md). The
+[offensive reconnaissance workflow](../../offensive/osint-active-recon.md) shows the same
+discovery from the attacker's side.
 
 ## Verification checklist
 
@@ -315,6 +317,7 @@ service).
 - [VPN gateway hardening](vpn-gateway-hardening.md)
 - [Restrict outbound traffic per service](per-service-egress-control.md)
 - [Host firewall and port management](../administration/firewall-port-management.md)
+- [External attack surface inventory](../assurance/external-attack-surface-inventory.md)
 - [Firewall default-deny audit](../assurance/firewall-default-deny.md)
 - [Microsegmentation](../../fundamentals/networking/microsegmentation.md)
 - [IDS and IPS](../../fundamentals/concepts/ids-ips.md)

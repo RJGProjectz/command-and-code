@@ -51,6 +51,7 @@ Every cloud uses the same topic set, so the Azure, AWS and GCP pages line up sid
 | --- | --- | --- | --- | --- |
 | [Azure / Entra ID Identity Posture Audit](../../tasks/assurance/azure-posture-audit.md) | Workflow | Azure, Entra ID | PowerShell | Assurance, Hardening, Administration |
 | [Azure Cloud Infrastructure and Resource Administration](../../tasks/administration/cloud-azure-resource-management.md) | Workflow | Azure, Entra ID | PowerShell, Bash | Administration |
+| [Build and Monitor an External Attack Surface Inventory (Defender View)](../../tasks/assurance/external-attack-surface-inventory.md) | Workflow | Linux, Azure, AWS, GCP | Bash | Assurance, Hardening |
 | [CISA SCuBA Microsoft 365 and Azure Baseline Compliance](../../tasks/assurance/cisa-scuba-compliance.md) | Workflow | Microsoft 365, Azure, Entra ID | PowerShell | Assurance, Compliance, Hardening |
 | [Credential Rotation After a Compromise](../../tasks/incident-response/credential-rotation-after-compromise.md) | Workflow | Active Directory, Windows Server, Linux, Entra ID, Azure | PowerShell, Bash, CMD | Incident Response, Administration |
 | [Enumerate Cloud Attack Surface across AWS, Azure and GCP](../../offensive/cloud-attack-surface-enumeration.md) | Workflow | AWS, Azure, GCP | Bash, Python | Assessment |

@@ -526,6 +526,7 @@ nav:
               - Azure External Guest Access: tasks/assurance/azure-guest-access-audit.md
               - CISA SCuBA Baseline Compliance: tasks/assurance/cisa-scuba-compliance.md
               - Service Account Audit: tasks/assurance/service-account-audit.md
+              - External Attack Surface Inventory: tasks/assurance/external-attack-surface-inventory.md
       - Detect:
           - Detection Engineering:
               - Overview: tasks/detection-engineering/index.md
