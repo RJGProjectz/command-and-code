@@ -219,8 +219,8 @@ a failure here does not stop the audit.
 | :--- | :--- |
 | Security Defaults off, no CA | [Azure Security Baseline — Identity & Access Controls](../hardening/cloud-azure-security-baseline.md) |
 | Legacy auth not blocked | [Azure Security Baseline — Conditional Access](../hardening/cloud-azure-security-baseline.md) |
-| Guest access too permissive | [Azure Security Baseline — Identity & Access Controls](../hardening/cloud-azure-security-baseline.md) |
-| No PIM / permanent GA accounts | [Identity & Directory Query Cookbook — Privileged Roles](../../references/identity-directory-query-cookbook.md) |
+| Guest access too permissive | [Entra ID identity hardening — guests and external collaboration](../hardening/entra-identity-attack-surface-hardening.md#5-guests-and-external-collaboration) |
+| No PIM / permanent GA accounts | [Entra ID identity hardening — PIM](../hardening/entra-identity-attack-surface-hardening.md#3-privileged-identity-management-for-roles-and-groups) · [Identity & Directory Query Cookbook — Privileged Roles](../../references/identity-directory-query-cookbook.md) |
 
 ## Related
 

@@ -497,6 +497,7 @@ nav:
               - Web Telemetry, Logging & Auditing Standards: tasks/hardening/web-telemetry-logging-standards.md
               - Web Application Security Testing: tasks/hardening/web-app-security-testing.md
               - Azure & Entra ID Security Baseline: tasks/hardening/cloud-azure-security-baseline.md
+              - Entra ID Identity Attack-Surface Hardening: tasks/hardening/entra-identity-attack-surface-hardening.md
               - AWS Security Baseline (CIS/Security Hub): tasks/hardening/cloud-aws-security-baseline.md
               - GCP Security Baseline (CIS/Security Command Center): tasks/hardening/cloud-gcp-security-baseline.md
               - Container & Kubernetes Hardening: tasks/hardening/container-kubernetes-hardening.md
