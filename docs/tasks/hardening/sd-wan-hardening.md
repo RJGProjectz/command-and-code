@@ -231,7 +231,7 @@ az graph query -q "resources
 | project name, resourceGroup,
     firewall = tostring(properties.azureFirewall.id),
     partner = tostring(properties.securityPartnerProvider.id)
-| where isempty(firewall) and isempty(partner)" -o table
+| where isempty(firewall) and isempty(partner)" --query data -o table
 
 # Routing intent on a hub (empty output = traffic is not forced through the hub's security service)
 az network vhub routing-intent list --resource-group "$RG" --vhub "hub1" -o table

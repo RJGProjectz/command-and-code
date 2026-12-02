@@ -139,6 +139,7 @@ Resources
 - [Windows networking](../windows/networking.md) · [Linux networking](../linux/networking.md) inside the guest
 - [Troubleshooting](troubleshooting.md#3-cannot-reach-a-vm)
 - [Firewall and port management](../../tasks/administration/firewall-port-management.md)
+- [Azure network attack-surface hardening](../../tasks/hardening/azure-network-hardening.md)
 
 ## Sources
 
