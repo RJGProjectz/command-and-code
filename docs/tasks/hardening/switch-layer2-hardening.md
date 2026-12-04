@@ -8,7 +8,7 @@ category: Workflow
 security_domain: Network
 author: RJGProjectz
 date_created: 2026-11-30
-last_updated: 2026-11-30
+last_updated: 2026-12-04
 tags: [switch, layer-2, lan, hardening, port-security, dhcp-snooping, dynamic-arp-inspection, ip-source-guard, bpdu-guard, root-guard, storm-control, dtp, vlan-hopping, private-vlan, ra-guard, dhcpv6-guard, cisco-ios]
 aliases: [switch hardening, Layer 2 hardening, L2 security, port security, DHCP snooping, DAI, dynamic ARP inspection, IP source guard, BPDU guard, root guard, loop guard, storm control, disable DTP, native VLAN, VLAN hopping, private VLAN, protected port, RA guard, DHCPv6 guard, rogue DHCP server, errdisable]
 difficulty: advanced
@@ -18,7 +18,7 @@ last_verified: 2026-11-30
 
 # Harden Switch Layer 2 — Port Security, DHCP Snooping, ARP Inspection, STP Guards and IPv6 First-Hop Security
 > **Created**: 2026-11-30T19:30:00Z
-> **Last Modified**: 2026-11-30T19:30:00Z
+> **Last Modified**: 2026-12-04T01:05:00Z
 > **Author**: RJGProjectz
 
 > [!CAUTION]
@@ -152,7 +152,7 @@ interface GigabitEthernet1/0/5
 | `protect` | Drops silently: avoid, you lose the evidence |
 
 A maximum of 2 or 3 allows a phone plus a PC. Port security is not authentication: a MAC address
-is easy to copy. Use 802.1X where you need to know *who* is on the port.
+is easy to copy. Use [802.1X](802-1x-nac-deployment.md) where you need to know *who* is on the port.
 
 Verify: `show port-security`, `show port-security interface GigabitEthernet1/0/5`,
 `show port-security address`.
@@ -359,6 +359,7 @@ additions such as rogue switches and implants).
 - [DHCP](../../fundamentals/networking/dhcp.md)
 - [Microsegmentation](../../fundamentals/networking/microsegmentation.md)
 - [ARP spoofing and DAI detection (Sigma)](../../detection/sigma/arp-spoofing-dai.md)
+- [802.1X and NAC deployment](802-1x-nac-deployment.md)
 - [Perimeter firewall hardening](perimeter-firewall-hardening.md)
 
 ## Sources
