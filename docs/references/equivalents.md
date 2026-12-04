@@ -24,10 +24,15 @@ The same question asked on each platform. Follow the links for options, output i
 | OS and build | `Get-CimInstance Win32_OperatingSystem` | `cat /etc/os-release; uname -r` |
 | Uptime / last boot | `(Get-CimInstance Win32_OperatingSystem).LastBootUpTime` | `uptime; who -b` |
 | [Listening ports](../platforms/windows/networking.md#find-listening-ports) | `Get-NetTCPConnection -State Listen` · `netstat -ano` | [`ss -lntup`](../platforms/linux/networking.md#find-listening-ports) |
-| Established connections | `Get-NetTCPConnection -State Established` | `ss -tnp state established` |
+| Established connections | `Get-NetTCPConnection -State Established` · live: [`Watch-NetConnection`](../toolbox/syswatch.md#watch-netconnection) | `ss -tnp state established` |
 | DNS lookup | `Resolve-DnsName example.com` | `dig example.com` |
 | DNS cache | `Get-DnsClientCache` | `resolvectl show-cache` on recent systemd-resolved versions; most other setups keep no local cache |
 | Processes | `Get-Process` · `tasklist` | `ps aux` |
+| Live CPU / memory, top processes | [`Watch-SystemTop`](../toolbox/syswatch.md#watch-systemtop) (`top`) | `top` · `htop` |
+| Live I/O by process | [`Watch-ProcessIo`](../toolbox/syswatch.md#watch-processio) (`iotop`) | `iotop -o` |
+| Watch new processes | [`Watch-ProcessStart`](../toolbox/syswatch.md#watch-processstart) (`pswatch`) | `execsnoop` (bcc / bpftrace) |
+| Repeat a command | [`Watch-Command`](../toolbox/syswatch.md#watch-command) (`watch`) | `watch -n 2 CMD` |
+| Follow a log | [`Watch-EventLog`](../toolbox/syswatch.md#watch-eventlog) (`evtail`) · `Get-Content FILE -Wait -Tail 10` | `journalctl -f` · `tail -f FILE` |
 | [Process by PID with command line](../platforms/windows/processes.md#find-a-process-by-pid) | `Get-CimInstance Win32_Process -Filter "ProcessId = 1234"` | [`ps -o pid,ppid,user,cmd -p 1234`](../platforms/linux/processes.md#find-a-process-by-pid) |
 | Process tree | [`Get-ProcessTree.ps1`](../toolbox/powershell.md#get-processtree) | `pstree -p -a -s 1234` |
 | Kill process | `Stop-Process -Id 1234 -Force` · `taskkill /PID 1234 /F` | `kill -9 1234` |
