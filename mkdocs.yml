@@ -482,6 +482,7 @@ nav:
               - Windows CIS User Rights & Account Policies: tasks/hardening/windows-cis-user-rights-assignment.md
               - Windows CIS Advanced Audit Policy: tasks/hardening/windows-cis-advanced-audit-policy.md
               - Windows CIS ASR & Credential Guard: tasks/hardening/windows-cis-attack-surface-reduction.md
+              - Windows Attack-Surface Reduction Checklist: tasks/hardening/windows-attack-surface-reduction-checklist.md
               - Linux Security Baseline (CIS/NIST): tasks/hardening/linux-security-baseline.md
               - Linux CIS Audit Tool (Ubuntu/RHEL): tasks/hardening/linux-cis-audit-tool.md
               - CIS Block Monitor (Windows/Linux): tasks/hardening/cis-block-monitor.md
@@ -496,6 +497,8 @@ nav:
               - Web Telemetry, Logging & Auditing Standards: tasks/hardening/web-telemetry-logging-standards.md
               - Web Application Security Testing: tasks/hardening/web-app-security-testing.md
               - Azure & Entra ID Security Baseline: tasks/hardening/cloud-azure-security-baseline.md
+              - Entra ID Identity Attack-Surface Hardening: tasks/hardening/entra-identity-attack-surface-hardening.md
+              - Azure Network Attack-Surface Hardening: tasks/hardening/azure-network-hardening.md
               - AWS Security Baseline (CIS/Security Hub): tasks/hardening/cloud-aws-security-baseline.md
               - GCP Security Baseline (CIS/Security Command Center): tasks/hardening/cloud-gcp-security-baseline.md
               - Container & Kubernetes Hardening: tasks/hardening/container-kubernetes-hardening.md
@@ -503,6 +506,12 @@ nav:
               - AD Kerberos & LDAP Protocol Hardening: tasks/hardening/ad-kerberos-ldap-hardening.md
               - Windows LAPS & Admin Tiering: tasks/hardening/windows-laps-admin-tiering.md
               - Per-Service Egress Control: tasks/hardening/per-service-egress-control.md
+              - SD-WAN Hardening (Cisco/Fortinet/Palo Alto/Azure): tasks/hardening/sd-wan-hardening.md
+              - VPN Gateway Hardening (IPsec/IKEv2 & SSL VPN): tasks/hardening/vpn-gateway-hardening.md
+              - Perimeter Firewall & Internet Edge Hardening: tasks/hardening/perimeter-firewall-hardening.md
+              - Switch Layer 2 Hardening: tasks/hardening/switch-layer2-hardening.md
+              - Network Device Management-Plane Hardening: tasks/hardening/network-device-management-plane-hardening.md
+              - 802.1X & NAC Deployment (Wired & Wireless): tasks/hardening/802-1x-nac-deployment.md
           - Assurance:
               - Overview: tasks/assurance/index.md
               - Posture Audit (Workstation/Server/AD): tasks/assurance/posture-audit.md
@@ -520,6 +529,7 @@ nav:
               - Azure External Guest Access: tasks/assurance/azure-guest-access-audit.md
               - CISA SCuBA Baseline Compliance: tasks/assurance/cisa-scuba-compliance.md
               - Service Account Audit: tasks/assurance/service-account-audit.md
+              - External Attack Surface Inventory: tasks/assurance/external-attack-surface-inventory.md
       - Detect:
           - Detection Engineering:
               - Overview: tasks/detection-engineering/index.md
@@ -620,6 +630,8 @@ nav:
               - SMTP & Mail Routing: fundamentals/networking/smtp.md
               - VPN Architectures: fundamentals/networking/vpn.md
               - Microsegmentation: fundamentals/networking/microsegmentation.md
+              - SD-WAN Architecture & Attack Surface: fundamentals/networking/sd-wan.md
+              - SASE, SSE & ZTNA: fundamentals/networking/sase-ztna.md
           - Identity, Access & Cryptography:
               - Kerberos Authentication: fundamentals/kerberos.md
               - LDAP & Active Directory: fundamentals/identity/ldap.md
@@ -663,6 +675,7 @@ nav:
       - Toolbox:
           - Overview: toolbox/index.md
           - PowerShell Tools: toolbox/powershell.md
+          - SysWatch Live Monitors: toolbox/syswatch.md
           - Bash Tools: toolbox/bash.md
           - Python Tools: toolbox/python.md
           - CLI Lookup Utility: toolbox/lookup.md

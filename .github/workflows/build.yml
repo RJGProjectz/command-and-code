@@ -86,6 +86,7 @@ jobs:
               'tests/powershell/AdPosture.Tests.ps1',
               'tests/powershell/AzurePosture.Tests.ps1',
               'tests/powershell/PostureBundle.Tests.ps1',
+              'tests/powershell/SysWatch.Tests.ps1',
               'tests/powershell/ScriptContract.Tests.ps1'
           )
           $config.Run.Exit = $true

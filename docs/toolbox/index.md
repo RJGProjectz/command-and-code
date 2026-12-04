@@ -16,6 +16,7 @@ Each tool page explains purpose, the problem it solves, inputs, outputs, depende
 | [Get-RecentLogons](powershell.md#get-recentlogons) | PowerShell | Flattened 4624/4625 logon history |
 | [Get-PersistenceSnapshot](powershell.md#get-persistencesnapshot) | PowerShell | Run keys, tasks, services, Winlogon, IFEO, startup, WMI — flagged |
 | [Invoke-EndpointTriage](powershell.md#invoke-endpointtriage) | PowerShell | Full Windows first-response collection with hash manifest |
+| [SysWatch](syswatch.md) | PowerShell | Live monitors: `top`, `iotop`, `nettop`, process-start and event-log tail, `watch`, system summary |
 | [get-listening-ports.sh](bash.md#get-listening-portssh) | Bash | Listeners with binary path, user, deleted/tmp flags |
 | [get-process-tree.sh](bash.md#get-process-treesh) | Bash | Ancestors and descendants of a PID |
 | [linux-triage.sh](bash.md#linux-triagesh) | Bash | Full Linux first-response collection with hash manifest |
@@ -45,6 +46,7 @@ Each tool page explains purpose, the problem it solves, inputs, outputs, depende
 | [PowerShell Toolbox](powershell.md) | Tool | Windows, Windows Server | PowerShell | Automation, Incident Response, Forensics, Investigation |
 | [Python Toolbox](python.md) | Tool | Windows, Linux, Microsoft 365, SentinelOne | Python | Automation, Incident Response, Investigation |
 | [Service Account Audit (Windows, Active Directory, Linux)](../tasks/assurance/service-account-audit.md) | Tool | Windows, Windows Server, Active Directory, Linux | PowerShell, Bash | Assurance, Hardening, Administration |
+| [SysWatch - Live CLI Monitors for Windows (top, iotop, nettop, process and event-log tail)](syswatch.md) | Tool | Windows, Windows Server | PowerShell | Administration, Troubleshooting, Incident Response, Investigation |
 | [Windows 11 CIS Benchmark Audit Tool (L1 / L2)](../tasks/hardening/windows-11-cis-audit-tool.md) | Tool | Windows | PowerShell | Hardening, Assurance, Administration |
 | [Windows Server CIS Benchmark Audit (Member Server / Domain Controller)](../tasks/hardening/windows-server-cis-audit-tool.md) | Tool | Windows Server, Active Directory | PowerShell, Python | Hardening, Assurance, Administration |
 
