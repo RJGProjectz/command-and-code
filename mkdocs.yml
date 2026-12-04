@@ -674,6 +674,7 @@ nav:
       - Toolbox:
           - Overview: toolbox/index.md
           - PowerShell Tools: toolbox/powershell.md
+          - SysWatch Live Monitors: toolbox/syswatch.md
           - Bash Tools: toolbox/bash.md
           - Python Tools: toolbox/python.md
           - CLI Lookup Utility: toolbox/lookup.md
