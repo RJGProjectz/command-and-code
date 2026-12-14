@@ -573,6 +573,9 @@ nav:
               - Credential Rotation After Compromise: tasks/incident-response/credential-rotation-after-compromise.md
               - Eradication and Recovery: tasks/incident-response/eradication-and-recovery.md
               - Post-Incident and Lessons Learned: tasks/incident-response/post-incident-lessons-learned.md
+              - Post-Mortem Report Standard: tasks/incident-response/post-mortem-report-standard.md
+              - Post-Mortem Report Templates: tasks/incident-response/post-mortem-report-templates.md
+              - Incident Post-Mortem Checklist: tasks/incident-response/post-incident-checklist.md
           - Investigation:
               - Overview: tasks/investigation/index.md
               - Suspicious Service: tasks/investigation/suspicious-service.md

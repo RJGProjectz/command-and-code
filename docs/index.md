@@ -46,7 +46,7 @@ Pick the lane that matches the job in front of you. Each lane opens with the fir
 
 <div class="grid cards cc-lanes" markdown>
 
--   :material-alarm-light-outline:{ .lg } **[Responding to an incident](tasks/incident-response/index.md)** <span class="cc-lane-count"><!-- cc:count tasks="Incident Response" -->160<!-- /cc:count --> entries</span>
+-   :material-alarm-light-outline:{ .lg } **[Responding to an incident](tasks/incident-response/index.md)** <span class="cc-lane-count"><!-- cc:count tasks="Incident Response" -->163<!-- /cc:count --> entries</span>
 
     ---
 
