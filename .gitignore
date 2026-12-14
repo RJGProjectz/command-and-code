@@ -19,6 +19,8 @@ tmp*/
 
 # PDF ingest: local ChromaDB store (never commit book text or embeddings)
 data/chromadb/
+# Local book library used by the PDF ingest (copyrighted; never commit)
+PDF's/
 
 # Internal Agent Operating & Governance Ledgers
 Audit/

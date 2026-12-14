@@ -24,6 +24,8 @@ Reusable scripts in `scripts/powershell/`. All of them:
 
 Every script is syntax-checked by the PowerShell parser (`python tools/cc.py code`) and linted with PSScriptAnalyzer in CI.
 
+For live, refreshing views (`top`, `iotop`, a connection monitor, process-start and event-log tails) see [SysWatch](syswatch.md).
+
 !!! note "Downloaded scripts"
     Files downloaded from the web are blocked by execution policy on many systems. After reviewing a script, run `Unblock-File .\Script.ps1`, or use `powershell.exe -ExecutionPolicy Bypass -File .\Script.ps1` for a single run.
 

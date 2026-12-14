@@ -8,7 +8,7 @@ category: Workflow
 security_domain: Governance
 author: RJGProjectz
 date_created: 2026-10-24
-last_updated: 2026-10-24
+last_updated: 2026-12-13
 tags: [incident-response, post-incident, lessons-learned, after-action-review, root-cause, timeline, mttd, mttr, metrics, remediation-tracking, feedback-loop, nist-800-61, lifecycle]
 aliases: [post-incident activity, lessons learned, after action review, AAR, hotwash, incident retrospective, root cause analysis, incident timeline, MTTD MTTR, incident metrics, remediation tracking, feedback loop detection engineering, how to close an incident]
 difficulty: intermediate
@@ -17,7 +17,7 @@ verified: false
 
 # Post-Incident Activity and Lessons Learned
 > **Created**: 2026-10-24T00:00:00Z
-> **Last Modified**: 2026-10-24T00:00:00Z
+> **Last Modified**: 2026-12-13T00:00:00Z
 > **Author**: RJGProjectz
 
 > [!CAUTION]
@@ -102,6 +102,10 @@ Retain the evidence and incident record per policy and any legal hold, track req
 contractual notifications, and distribute the final report to the agreed stakeholders on a need-to-know
 basis.
 
+Write the final report to the [Incident Post-Mortem Report (PMR) Standard](post-mortem-report-standard.md),
+start from the [report templates](post-mortem-report-templates.md), and review it with the
+[Incident Post-Mortem Checklist](post-incident-checklist.md).
+
 ## 8. Close the incident
 
 - Timeline and root cause are documented and agreed.
@@ -114,6 +118,9 @@ When these hold, close the incident — the lifecycle returns to **Preparation**
 
 ## Related
 
+- [Incident Post-Mortem Report (PMR) Standard](post-mortem-report-standard.md)
+- [Post-Mortem Report Templates](post-mortem-report-templates.md)
+- [Incident Post-Mortem Checklist](post-incident-checklist.md)
 - [Eradication and Recovery](eradication-and-recovery.md)
 - [Automated Multi-Vector Containment](automated-containment.md)
 - [Detection Development Lifecycle](../detection-engineering/detection-development-lifecycle.md)

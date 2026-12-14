@@ -8,7 +8,7 @@ category: Network Attacks
 security_domain: Network
 author: RJGProjectz
 date_created: 2026-10-12
-last_updated: 2026-10-12
+last_updated: 2026-12-04
 tags: [concept, mac-address, layer-2, nac]
 aliases: [MAC address, data link layer, How to Change Your MAC Address, MAC spoofing, Network Access Control (NAC), 802.1X]
 difficulty: basic
@@ -17,7 +17,7 @@ verified: false
 
 # MAC Addresses and Spoofing
 > **Created**: 2026-10-12T04:00:00Z
-> **Last Modified**: 2026-10-12T04:00:00Z
+> **Last Modified**: 2026-12-04T01:05:00Z
 > **Author**: RJGProjectz
 
 !!! danger "VERIFY BEFORE PRODUCTION USE"
@@ -31,7 +31,8 @@ Switches forward frames by MAC, DHCP hands out leases by MAC, and many networks 
 is a normal driver setting — phones randomise it for privacy — so MAC filtering alone is weak access control.
 
 **Network Access Control (NAC)** fixes that by making the device authenticate before the switch port or Wi-Fi opens:
-802.1X with a certificate or credential, optionally plus a health check.
+802.1X with a certificate or credential, optionally plus a health check
+([802.1X and NAC deployment](../../tasks/hardening/802-1x-nac-deployment.md)).
 
 ## How it works
 

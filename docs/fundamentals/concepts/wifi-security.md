@@ -8,7 +8,7 @@ category: Network Defense
 security_domain: Network
 author: RJGProjectz
 date_created: 2026-10-12
-last_updated: 2026-10-12
+last_updated: 2026-12-04
 tags: [concept, wifi, wireless, wpa2, wpa3, 802.1x]
 aliases: [Wireless Security, How to Secure Wireless Networks, Wired Equivalent Privacy (WEP), Wi-Fi Protected Access (WPA), Wi-Fi Protected Access II (WPA2), WPA3, Temporal Key Integrity Protocol (TKIP), Wifi Bands, WEP Cracking, Exploiting WEP, Fake Authentication Attack, ARP Request Replay Attacks, Exploiting ARP Replay Attacks]
 difficulty: basic
@@ -17,7 +17,7 @@ verified: false
 
 # Wi-Fi Security (WEP, WPA, WPA2, WPA3)
 > **Created**: 2026-10-12T04:00:00Z
-> **Last Modified**: 2026-10-12T04:00:00Z
+> **Last Modified**: 2026-12-04T01:05:00Z
 > **Author**: RJGProjectz
 
 !!! danger "VERIFY BEFORE PRODUCTION USE"
@@ -63,7 +63,8 @@ more data over shorter range. 6 GHz (Wi-Fi 6E/7) only allows WPA3 and PMF — a 
 
 Secure-by-default checklist for a network you own:
 
-- WPA3-Personal or WPA2/WPA3 transition mode at home; **WPA2/WPA3-Enterprise with EAP-TLS** in an organisation.
+- WPA3-Personal or WPA2/WPA3 transition mode at home; **WPA2/WPA3-Enterprise with EAP-TLS** in an organisation
+  ([802.1X and NAC deployment](../../tasks/hardening/802-1x-nac-deployment.md)).
 - Disable WEP, WPA (TKIP) and **WPS** (its PIN can be brute-forced).
 - Turn on **PMF** (required for WPA3, "optional/capable" for mixed networks).
 - PSK networks: passphrase of 20+ random characters; rotate when staff leave; separate guest SSID on its own VLAN.
